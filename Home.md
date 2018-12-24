@@ -1,6 +1,4 @@
-Welcome to the vue-admin wiki!
-生成FORM表单部分参数注释
-/**
+
  * 表格表头数据
  * @label: 列表TH名称
  * @replaceName: TD跳转的路由name,默认不跳转
@@ -9,9 +7,9 @@ Welcome to the vue-admin wiki!
  * @name: 列表TR显示DATA的别名(重要)
  * @size: 按钮大小（medium/small/mini 默认为medium）
  * @operating：列表操作按钮，包含按钮的名字，按钮类型以及按钮操作（例如：编辑/删除）
-*/
 
-/**
+
+
   * 表格操作数据
   * @type {{formData: {labelWidth: string, labelPosition: string, max: string, formList: {type: string, inputType: string, disabled: boolean, inputLabel: string, modelName: string, placeholder: string, required: boolean, defaultValue: null}[]}, buttonList: *[]}}
   * @labelWidth：输入框前名称的宽度(默认为80px)
@@ -31,4 +29,4 @@ Welcome to the vue-admin wiki!
   * @operating: 按钮操作类型
   * @size: 按钮大小（medium/small/mini 默认为medium）
   * @buttonName：按钮名称
-  */
+  
